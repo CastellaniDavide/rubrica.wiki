@@ -1,3 +1,3 @@
 ## :octocat: Description :octocat:
-Rubrica salvata in JSON e relativvo programma per l'estrapolazione dei dati
-![CastellaniDavide/rubrica](https://opengraph.githubassets.com/3ca247f941cb6b1937f5e9c5ab058dc955a91144b93917a229d21f956a8a9538/CastellaniDavide/rubrica)
+Rubrica salvata in JSON e relativo programma per l'estrapolazione dei dati
+![CastellaniDavide/rubrica](https://opengraph.githubassets.com/066a8f8d8a2674a3e4e2cf17f8fc9aaa7190dfbb77ce2b83bbe19d4337edf625/CastellaniDavide/rubrica)

@@ -3,12 +3,15 @@
 ```
 
 ├── bin # source code
-│   └── rubrica
-└── docs # documentation
-    ├── CHANGELOG.md
-    ├── CODE_OF_CONDUCT.md
-    ├── LICENSE
-    └── README.md
+│   └── rubrica.py
+├── docs # documentation
+│   ├── CHANGELOG.md
+│   ├── CODE_OF_CONDUCT.md
+│   ├── LICENSE
+│   ├── README.md
+│   └── _config.yml
+└── src
+    └── contacts.json
 
-2 directories, 5 files
+3 directories, 7 files
 ```
